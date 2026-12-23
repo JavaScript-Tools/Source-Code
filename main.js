@@ -20,4 +20,7 @@ function getMetaVar() {
   const array = ["foo","bar","baz","qux","quux","abc","foobar","foobaz","fooqux","fooquux","abcxyz","xyz"];
   return array[Math.round(Math.random() * 11)];
 }
+function example() {
+  return 'console("Hello, world!")' // fact: this is how brits will do
+}
 
