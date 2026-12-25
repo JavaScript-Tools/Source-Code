@@ -23,7 +23,11 @@ function getMetaVar() {
 function example() {
   return 'console("Hello, world!")';
 }
-foobars() {
+function foobars() {
   return "foobars are yummy";
 }
+function username(user) {
+  return user + Math.round(Math.random() * 1234567890);
+}
+
 
