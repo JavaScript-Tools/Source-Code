@@ -10,9 +10,6 @@ function condition(a,b,c) {
 function random() {
   return Math.round(Math.random);
 }
-function atan2(x,y) { 
-  return Math.atan(x / y);
-}
 function greet(name) {
   return "hello " + name;
 }
